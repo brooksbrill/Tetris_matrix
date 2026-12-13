@@ -9,7 +9,7 @@ The project features an ESP32-S3 microcontroller, but honestly most old microcon
 There is a 128X64 OLED display used for the mode selection MENU and displaying the current battery.
 For navigation and controls, I used a simple push button and an 10k POT.
 For charging the battery I used a BMS Chip, a boost module, a battery cell, a 3.7V 18650 battery, and a switch to divert power to the board.
-- In order to read the current battery charge, I had to implement a Wheatstone bridge.
+- In order to read the current battery charge, I had to implement a Voltage Divider.
 
 
 Every behavior was coded in C++.
